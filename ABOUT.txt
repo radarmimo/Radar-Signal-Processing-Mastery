@@ -1,0 +1,5 @@
+Repository: Radar-Signal-Processing-Mastery
+Description: Short-course materials for Radar Signal Processing Mastery presented for IEEE Signal Processing Society in 2024.
+Website: https://radarmimo.com
+Topics: radar signal-processing education short-course ieee-sps
+Visibility: Private initially; review permissions and included third-party materials before public release.
